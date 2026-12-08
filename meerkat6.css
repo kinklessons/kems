@@ -1,0 +1,561 @@
+/*============================================================================
+Colors and typography
+============================================================================*/
+
+
+
+/*============================================================================
+Basic layout and typography behavior
+============================================================================*/
+div, h1, h2, h4, p, img {
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+div, img, h1 {
+    width: 100%;
+}
+
+body {
+    background-color: #ffffff;
+    margin: 0pt;
+    font-family: 'Open sans', sans-serif;
+    font-size: 14pt;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 799px) {
+    body { font-size: 12pt;	line-height: 1.5; }
+}
+
+
+/*============================================================================
+Headers
+============================================================================*/
+h1 {
+    margin: 0em;
+    text-transform: none;
+    letter-spacing: 0em;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+h2 {
+    margin-top: 2em;
+    margin-bottom: 1em;
+    width: 100%;
+    border-radius: 12pt;
+    padding-left: 0.4em;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    line-height: 1.8em;
+    font-size: 1.8em;
+    letter-spacing: .032em;
+    background-color: #0c8567;
+}
+
+h2, h2 a {
+    text-decoration: none;
+    color: white;
+}
+
+h2.directory { margin-bottom: 0pt; }
+
+h3 {
+    color: #0a6a52;
+    font-size: 1.2em;
+    text-decoration: none;
+}
+
+h3, h3 a {
+    margin-top: 0em;
+    margin-bottom: 0em;
+    text-transform: none;
+    font-weight: 700;
+}
+
+h3.techHeader { margin-top: 1em; }
+
+h4 {
+    margin-bottom: 0em;
+}
+
+h1, h2, h3, h4 { scroll-margin-top: 44pt; }
+
+@media screen and (max-width: 799px) {
+    h1 { font-size: 16pt; }
+    h2 { font-size: 16pt; border-radius: 6pt; }
+    h3, h3 a { font-size: 1em; font-weight: 700; }
+    h1, h2, h3, h4 { scroll-margin-top: 60pt; }
+}
+
+
+/*============================================================================
+Text
+============================================================================*/
+p {
+    margin-top: 0em;
+    margin-bottom: 0em;
+    font-weight: 400;
+}
+
+p + p {
+    margin-top: 0.7em;
+}
+
+p + h3, p + h4, p + h4:first-of-type, p + h5, p + h5:first-of-type, ul + h3, ul + h4, ul + p {
+    margin-top: 1.4em;
+}
+
+h2 + p, h4 + p, h5 + p {
+    margin-top: 0em;
+}
+
+a {
+    color: #0a6a52;
+}
+
+strong {
+    font-weight: 700;
+}
+
+.tagged {
+    color: #07503e;
+    background-color: #cee7e1;
+    font-size: 0.7em;
+    padding-top: 0.3em;
+    padding-bottom: 0.3em;
+    line-height: 2.4em;
+    padding-left: 1em;
+    padding-right: 1em;
+    margin-right: 1em;
+}
+
+a .tagged, .tagged, .tagged a {
+    text-decoration: none;
+}
+
+.venueLocation {
+    color: #606060;
+    font-style: italic;
+}
+
+a .faqLink {
+    color: #3d9d85;
+    font-size: 0.7em;
+}
+
+a.plain {
+    text-decoration: none;
+}
+
+
+/*============================================================================
+Bullet lists
+============================================================================*/
+ul, li {
+    margin-bottom: 0em;
+    margin-top: 0em;
+}
+
+ul {
+    padding-left: 2em;
+}
+
+li {
+    padding-bottom: 0em;
+    padding-left: 0em;
+    padding-right: 2em;
+}
+
+p + ul {
+    margin-top: 0em;
+}
+
+ul + p {
+    margin-top: 1.4em;
+}
+
+
+/*============================================================================
+Tables
+============================================================================*/
+th, td {
+    padding-right: 3em;
+    text-align: left;
+}
+
+/*============================================================================
+Document structure
+============================================================================*/
+div.webBodyAll {
+    width: 100%;
+    background-color: white;
+}
+
+div.webBodyCenter {
+    max-width: 800px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: visible;
+}
+
+div.webBodyContents {
+    padding-top: 60pt;
+    padding-bottom: 120px;
+}
+
+@media screen and (max-width: 799px) {
+    div.webBodyContents { padding-top: 60pt; padding-bottom: 32px; }
+}
+
+
+/*----------------------------------------------------------------------------
+Page header (desktop-only)
+This is the large header at the top of the page that contains our h1.
+It sits just under the nav bar.
+----------------------------------------------------------------------------*/
+div.pageHeader {
+    width: 100%;
+    height: 224pt;          /* Includes 32pt for nav bar */
+    overflow: visible;
+    background-color: #0c8567;
+    color: #ffffff;
+}
+
+div.pageHeaderCenter {
+    max-width: 1045px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: visible;
+}
+
+h1.pageHeader {
+    position: absolute;
+    top: 60pt;              /* Includes 32pt offset for nav bar */
+    left: 100pt;
+    line-height: 96pt;
+    font-size: 48pt;
+}
+
+div.pageHeaderSubtitle {
+    position: absolute;
+    top: 132pt;             /* Includes 32 pt offset for nav bar */
+    left: 100pt;
+    line-height: 44pt;
+    font-size: 24pt;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+div.pageHeaderSubtitle, div.pageHeaderSubtitle a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+img.pageHeaderLogo {
+    position: absolute;
+    top: 92pt;              /* Includes 32 pt offset for nav bar */
+    left: 8pt;
+    height: 72pt;
+    width: 72pt;
+}
+
+@media screen and (max-width: 799px) {
+    div.pageHeader { display: none; }
+}
+
+
+/*------------------------------------------------------------------------------
+Navigation bar (desktop-only)
+This is a thin navigation bar that floats at the top of the page.
+----------------------------------------------------------------------------*/
+div#headers {
+    position: fixed;
+    top: 0px;
+    overflow: visible;
+}
+
+div.navBar {
+    width: 100%;
+    height: 32pt;
+    overflow: visible;
+    font-weight: 300;
+    letter-spacing: .064em;
+    background-color: #0a6a52;
+    color: white;
+}
+body { scroll-padding-top: 32pt; }      /* 32pt for nav bar */
+
+div.navBarItem, div.navBarItemImg {
+    float: left;
+    padding-left: 0pt;
+    padding-right: 50pt;
+    width: auto;
+    font-size: 16pt;
+    line-height: 32pt;
+    text-align: left;
+}
+
+div.navBarItem a, div.navBarItemImg a {
+    color: white;
+    text-decoration: none;
+}
+
+div.navBarItemImg {
+    top: 8pt;
+    width: 16pt;
+    height: 16pt;
+    line-height: 16pt;
+}
+
+div.navBarItemImg a, div.navBarItemImg a img {
+    top: 0pt;
+    left: 0pt;
+    height: 16pt;
+    width: 16pt;
+}
+
+.headroom {
+    will-change: transform;
+    transition: transform 200ms linear;
+}
+.headroom--pinned {
+    transform: translateY(0%);
+}
+.headroom--unpinned {
+    transform: translateY(-100%);
+}
+
+@media screen and (max-width: 799px) {
+    div.navBar { display: none; }
+}
+
+
+/*------------------------------------------------------------------------------
+Hybrid bar (mobile-only)
+This combines the h1 page header as well as the navigation menu.
+----------------------------------------------------------------------------*/
+div.hybridBar {
+    display: none;
+    width: 100%;
+    height: 48pt;
+    overflow: visible;
+    background-color: #0c8567;
+    color: #ffffff;
+}
+
+h1.hybridBar {
+    position: fixed;
+    top: 0em;
+    left: 0.5em;
+    width: auto;
+    line-height: 48pt;
+    font-size: 16pt;
+}
+
+div.navButton {
+    display: inline-block;
+    width: auto;
+    position: relative;
+    float: right;
+    overflow: visible;
+}
+
+button.navButton, button.navButton:hover {
+    display: inline-block;
+    margin: 0pt;
+    top: 0pt;
+    height: 48pt;
+    line-height: 48pt;
+    width: 60px;
+    padding: 0pt;
+    color: white;
+    font-size: 20pt;
+    border: none;
+    background-color: #0c8567;
+    text-align: center;
+}
+
+div#navMenu {
+    display: none;
+    position: absolute;
+    left: -140px;
+    width: 220px;
+    z-index: 1;
+    font-size: 12pt;
+}
+
+div#navMenu a {
+    display: block;
+    height: 32pt;
+    width: 200px;
+    line-height: 32pt;
+    padding-left: 20px;
+    text-decoration: none;
+    font-size: 12pt;
+    letter-spacing: .064em;
+    font-weight: 300;
+    background-color: #0a6a52;
+    color: white;
+}
+
+@media screen and (max-width: 799px) {
+    div.hybridBar { display: inline-block; }
+}
+
+
+/*============================================================================
+Footer
+============================================================================*/
+div.webFooter {
+    margin-top: 40px;
+    margin-bottom: 40pt;
+    color: #808080;
+}
+
+@media screen and (max-width: 799px) {
+    div.webFooter { margin-bottom: 20pt; }
+}
+
+
+/*------------------------------------------------------------------------------
+We use the interrupt block for important announcements
+------------------------------------------------------------------------------*/
+div.interrupt {
+    margin-top: 32pt;
+    margin-bottom: 64pt;
+    padding: 12pt;
+    border-color: #0c8567;
+    border-width: 2pt;
+    border-style: solid;
+    background-color: #cee7e1;
+}
+
+div.interrupt h3 {
+    font-size: 24pt;
+}
+
+
+/*------------------------------------------------------------------------------
+Event listings: desktop
+Event display is sufficiently different between mobile and desktop that it's
+just easier to render them completely separately.
+------------------------------------------------------------------------------*/
+div.desktopEvent {
+    margin-top: 2em;
+    display: grid;
+    grid-template-columns: 160pt auto;
+}
+
+div.desktopDateBlock {
+    grid-column: 1;
+    height: 128pt;
+    border-radius: 8pt;
+    border-width: 4pt;
+    border-color: #3d9d85;
+    border-style: solid;
+    padding: 8pt;
+    background-color: white;
+    color: black;
+    font-size: 14pt;
+    line-height: 22pt;
+}
+
+div.desktopDateBlock h3 {
+    font-weight: 600;
+    font-size: 14pt;
+    color: #000000;
+}
+
+div.desktopDateBlock strong {
+    font-size: 16pt;
+}
+
+span.desktopLocation {
+}
+
+div.desktopLink1 {
+    position: absolute;
+    top: 95pt;
+    left: 8pt;
+}
+
+div.desktopLink2 {
+    position: absolute;
+    top: 95pt;
+    left: 80pt;
+    width: 80pt;
+    padding-right: 14pt;
+    text-align: right;
+}
+
+div.desktopLink1 a, div.desktopLink2 a {
+    color: #0a6a52;
+}
+
+div.desktopDetailBlock {
+    grid-column: 2;
+    padding-left: 20pt;
+    padding-top: 12pt;
+    font-size: 14pt;
+    line-height: 22pt;
+    color: #606060;
+}
+
+div.desktopDetailBlock h3, div.desktopDetailBlock h3 a {
+    font-size: 16pt;
+    font-weight: 600;
+    color: #0a6a52;
+}
+
+span.desktopInstructor {
+    color: #000000;
+}
+
+span.admissionCriteria, span.admissionCriteria a {
+    font-weight: 400;
+    color: #0a6a52;
+}
+
+@media screen and (max-width: 799px) {
+    div.desktopEvent { display: none; }
+}
+
+
+/*------------------------------------------------------------------------------
+Event listings: mobile
+Event display is sufficiently different between mobile and desktop that it's
+just easier to render them completely separately.
+------------------------------------------------------------------------------*/
+div.mobileEventBlock {
+    display: none;
+    margin-top: 1.4em;
+    margin-bottom: 6pt;
+    border-radius: 8pt;
+    border-width: 4pt;
+    border-color: #0c8567;
+    border-style: solid;
+    padding: 8pt;
+    background-color: white;
+    color: black;
+}
+
+div.mobileEventBlock p {
+    margin-top: 0em;
+}
+
+div.mobileEventDetails {
+    display: none;
+}
+
+@media screen and (max-width: 799px) {
+    div.desktopEvent { display: none; }
+    div.mobileEventBlock, div.mobileEventDetails { display: block; }
+}
